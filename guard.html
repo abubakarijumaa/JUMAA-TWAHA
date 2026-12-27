@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIT Library Booking System - Guard Approval</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay">
+    <main class="container">
+      <header class="header">
+        <h1>NIT Library Booking System</h1>
+        <p class="subtitle">Guard approval screen, seat verification &amp; library book catalog</p>
+        <nav class="nav">
+          <a href="index.html" class="nav-link">&larr; Back to Student Booking Screen</a>
+        </nav>
+      </header>
+
+      <section class="card stats-card">
+        <div class="stat">
+          <span class="stat-label">Available Seats</span>
+          <strong id="seatsLeft">30</strong> / <span id="totalSeats">30</span>
+        </div>
+        <div id="spaceAlert" class="alert hidden">
+          Library is currently full. New bookings will join the WAITLIST.
+        </div>
+      </section>
+      
+          <section class="card">
+      <h2>Verify Ticket / Reg No</h2>
+      <div class="row">
+        <input type="text" id="searchInput" placeholder="Enter Ticket ID or NIT/BCS/2026/..." />
+        <button id="verifyBtn" type="button">Verify</button>
+      </div>
+      <div id="resultBox" class="status-box hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2>Active Bookings</h2>
+      <button id="resetDemoBtn" type="button" class="secondary">Reset Demo Seats (30)</button>
+      <ul id="bookingsList"></ul>
+    </section>
+  </div>
+
+            />
+          </div>
+
+      <!-- Sehemu ya Approver / Guard ku-upload majina ya vitabu vilivyopo library -->
+      <section class="card"
+        <h2>Upload / Manage Present Books (Approver)</h2>
+
+        <div class="form-group">
+          <label for="newBookInput">New Book Name</label>
+          <div style="display: flexbox; gap: 8px;">
+            <input
+              type="text"
+              id="newBookInput"
+              placeholder="Andika jina la kitabu kilichopo library..."
+              autocomplete="off"
+              style="flex: 1;"
+            />
+            <button id="uploadBookBtn" type="button">Upload Book</button>
+          </div>
+        </div>
+        <p id="bookUploadStatus" class="status-note"></p>
+        <ul id="approverBookList" class="list"></ul>
+      </section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,117 @@
+body {
+background-image: url(nit-jpg.jpg);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+min-height: 100vh;
+}
+.container {
+  max-width: 720px;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, select, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  box-sizing: border-box;
+}
+
+button {
+  background: #0f766e;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 14px;
+}
+
+button.secondary {
+  background: #475569;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+.row input {
+  flex: 1;
+  margin-top: 0;
+}
+
+.row button {
+  width: auto;
+  margin-top: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+.alert {
+  margin-top: 10px;
+  padding: 10px;
+  background: #fee2e2;
+  color: #991b1b;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.ticket {
+  margin-top: 14px;
+  padding: 12px;
+  background: #ecfdf5;
+  border: 1px solid #10b981;
+  border-radius: 8px;
+}
+
+.status-box {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.valid {
+  background: #dcfce7;
+  color: #166534;
+  border: 2px solid #16a34a;
+}
+
+.waitlist {
+  background: #fef9c3;
+  color: #854d0e;
+  border: 2px solid #eab308;
+}
+
+.invalid {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 2px solid #dc2626;
+}
+

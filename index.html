@@ -1,0 +1,152 @@
+a<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIT Library Booking System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay">
+    <main class="container">
+      <header class="header">
+        <h1>NIT Library Booking System</h1>
+        <p class="subtitle">Seat reservation, guard verification &amp; available books</p>
+        <nav class="nav">
+          <a href="guard.html" class="nav-link">Guard Approval Screen &rarr;</a>
+        </nav>
+      </header>
+
+      <section class="card stats-card">
+        <div class="stat">
+          <span class="stat-label">Available Seats</span>
+          <strong id="seatsLeft">30</strong> / <span id="totalSeats">30</span>
+        </div>
+        <div id="spaceAlert" class="alert hidden">
+          Library is currently full. New bookings will join the WAITLIST.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Book a Seat</h2>
+        <form id="bookingForm">
+          <div class="form-group">
+            <label for="regNo">Registration Number (Reg No / ID)</label>
+            <input
+              type="text"
+              id="regNo"
+              name="regNo"
+              placeholder="NIT/BCS/2026/0001"
+              maxlength="24"
+              autocomplete="off"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="studentName">Student Full Name </label>
+            <input
+              type="text"
+              id="studentName"
+              name="studentName"
+              placeholder="ENTER THREE NAMES IN CAPITAL LETTERS"
+              autocomplete="off"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phoneNo">Student Phone Number </label>
+            <input
+              type="tel"
+              id="phoneNo"
+              name="phoneNo"
+              placeholder="0712345678"
+              inputmode="numeric"
+              maxlength="10"
+              pattern="^(06|07)[0-9]{8}$"
+              title="Anza na 06 au 07 na uweke tarakimu 10 tu"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="bookName">Book Name (Optional)</label>
+            <input
+              type="text"
+              id="bookName"
+              name="bookName"
+              placeholder="e.g. Introduction to C Programming"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="bookingType">Booking Type</label>
+            <select id="bookingType" name="bookingType">
+              <option value="single">Single Seat</option>
+              <option value="group">Group Session</option>
+            </select>
+          </div>
+
+          <div id="groupCountBox" class="form-group hidden">
+            <label for="seatCount">Number of Seats Required</label>
+            <input
+              type="number"
+              id="seatCount"
+              name="seatCount"
+              min="2"
+              max="15"
+              value="2"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="serviceType">Service Type</label>
+            <select id="serviceType" name="serviceType">
+              <option value="Reading Desk">Reading Desk</option>
+              <option value="Group Discussion">Group Discussion</option>
+              <option value="Laptop / Research">Laptop / Research</option>
+            </select>
+          </div>
+
+          <button type="submit">Book Seat</button>
+        </form>
+
+        <div id="ticketBox" class="ticket-box hidden"></div>
+      </section>
+
+      <section class="card">
+        <h2>List of Books Present</h2>
+        <div class="form-group">
+          <input
+            type="text"
+            id="bookSearchInput"
+            placeholder="Search book name..."
+            autocomplete="off"
+          />
+        </div>
+        <ul id="bookSearchResults" class="list hidden"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Feedback / Requests</h2>
+        <div class="form-group">
+          <label for="feedbackText">Send a note to library desk</label>
+          <textarea
+            id="feedbackText"
+            rows="3"
+            placeholder="Write your feedback or book request..."
+          ></textarea>
+        </div>
+        <button id="sendFeedbackBtn" type="button" class="secondary">
+          Send Feedback
+        </button>
+        <p id="feedbackStatus" class="status-note"></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
